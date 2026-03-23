@@ -1,0 +1,47 @@
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\appsettings.Development.json
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\appsettings.json
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Altura20 Logistics.staticwebassets.endpoints.json
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Altura20 Logistics.exe
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Altura20 Logistics.deps.json
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Altura20 Logistics.runtimeconfig.json
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Altura20 Logistics.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Altura20 Logistics.pdb
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\BCrypt.Net-Next.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Application.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Infrastructure.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Application.pdb
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Infrastructure.pdb
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\Altura20 Logistics.csproj.AssemblyReference.cache
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\Altura20 Logistics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\Altura20 Logistics.AssemblyInfoInputs.cache
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\Altura20 Logistics.AssemblyInfo.cs
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\Altura20 Logistics.csproj.CoreCompileInputs.cache
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\Altura20 Logistics.MvcApplicationPartsAssemblyInfo.cs
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\Altura20 Logistics.MvcApplicationPartsAssemblyInfo.cache
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\scopedcss\bundle\Altura20 Logistics.styles.css
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\staticwebassets.build.json
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\staticwebassets.development.json
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\swae.build.ex.cache
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\Altura20.733A2E69.Up2Date
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\Altura20 Logistics.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\refint\Altura20 Logistics.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\Altura20 Logistics.pdb
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\Altura20 Logistics.genruntimeconfig.cache
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\obj\Debug\net10.0\ref\Altura20 Logistics.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Altura20\Altura20 Logistics\Altura20 Logistics\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll

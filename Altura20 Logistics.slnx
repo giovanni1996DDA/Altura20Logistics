@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Altura20 Logistics/Altura20 Logistics.csproj" />
+  <Project Path="Application/Application.csproj" />
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+</Solution>
